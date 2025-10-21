@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+*.egg
+*.pyo
+
+# Environnements
+.venv/
+venv/
+.env
+.env.*
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_restore
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Données & artefacts
+data/raw/*
+!data/raw/.gitkeep
+data/inter/*
+!data/inter/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+
+# Figures si volumineuses (au choix)
+figures/*
+!figures/.gitkeep
+
+# Parquets/CSV temporaires (si tu ne veux pas les versionner)
+*.parquet
+*.feather
+*.h5
+
+# Logs
+logs/
+*.log
